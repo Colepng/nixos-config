@@ -50,5 +50,7 @@
     telegram-desktop
     vscode
     clang-tools
+    metals
+    scalafmt
   ];
 }

@@ -38,6 +38,75 @@
     ];
   };
 
+  # work mounts
+  fileSystems."/home/cole/HyperHsa/code" = {
+    device = "swdev2@192.168.0.10:/D:/swdev2";
+    fsType = "sshfs";
+    options = [
+      # disable auto mounting
+      "noauto"
+      "_netdev"
+      "IdentityFile=/home/cole/.ssh/id_ed25519"
+      "UserKnownHostsFile=/home/cole/.ssh/known_hosts"
+      "ConnectTimeout=5"
+      "ServerAliveInterval=5"
+      "ServerAliveCountMax=2"
+      "reconnect"
+      "ControlMaster=no"
+      # I own the files over windows user
+      "allow_other"
+      "uid=1000"
+      "gid=100"
+      # speed!
+      "Ciphers=aes128-gcm@openssh.com"
+      "Compression=no"
+      "max_conns=4"
+      # dir caching
+      "dir_cache=yes"
+      "dcache_timeout=300"
+      "dcache_max_size=100000"
+      # file caching, helps clangd perf
+      "auto_cache"
+      "attr_timeout=300"
+      "entry_timeout=300"
+      "negative_timeout=300"
+    ];
+  };
+
+  fileSystems."/home/cole/HyperHsa/dk" = {
+    device = "swdev2@192.168.0.10:/D:/code/dk";
+    fsType = "sshfs";
+    options = [
+      # disable auto mounting
+      "noauto"
+      "_netdev"
+      "ro"
+      "IdentityFile=/home/cole/.ssh/id_ed25519"
+      "UserKnownHostsFile=/home/cole/.ssh/known_hosts"
+      "ConnectTimeout=5"
+      "ServerAliveInterval=5"
+      "ServerAliveCountMax=2"
+      "reconnect"
+      "ControlMaster=no"
+      # I own the files over windows user
+      "allow_other"
+      "uid=1000"
+      "gid=100"
+      # speed!
+      "Ciphers=aes128-gcm@openssh.com"
+      "Compression=no"
+      "max_conns=4"
+      # dir caching
+      "dir_cache=yes"
+      "dcache_timeout=3600"
+      # different file caching, helps clangd perf
+      "kernel_cache"
+      "attr_timeout=3600"
+      "entry_timeout=3600"
+      "negative_timeout=3600"
+    ];
+  };
+
   swapDevices = [
     { device = "/dev/disk/by-uuid/9398101e-748c-4477-973a-62b9b2052a80"; }
   ];

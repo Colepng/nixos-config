@@ -55,5 +55,6 @@
     idris2
     idris2Packages.idris2Lsp
     idris2Packages.pack
+    python3Packages.python-lsp-server
   ];
 }

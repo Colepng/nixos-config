@@ -52,5 +52,8 @@
     clang-tools
     metals
     scalafmt
+    idris2
+    idris2Packages.idris2Lsp
+    idris2Packages.pack
   ];
 }

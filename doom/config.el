@@ -87,3 +87,31 @@
 ;; use the fullpath of the user on the target, useful for windows
 (after! tramp
   (add-to-list 'tramp-remote-path 'tramp-own-remote-path))
+
+
+(use-package! idris-mode
+  :mode ("\\.l?idr\\'" . idris-mode)
+  :config
+
+  (require 'flycheck-idris) ;; Syntax checker
+  (add-hook 'idris-mode-hook #'flycheck-mode)
+
+  (after! lsp-mode
+    (add-to-list 'lsp-language-id-configuration '(idris-mode . "idris2"))
+
+    (lsp-register-client
+     (make-lsp-client
+      :new-connection (lsp-stdio-connection "idris2-lsp")
+      :major-modes '(idris-mode)
+      :server-id 'idris2-lsp))
+    )
+  (add-hook 'idris-mode-hook #'lsp!)
+
+  :custom
+  (idris-interpreter-path "idris2")
+  )
+
+
+(setq lsp-semantic-tokens-enable t) ;; Optionally enable semantic tokens
+
+(setq lsp-clients-clangd-args '("--background-index" "--clang-tidy" "--experimental-modules-support" "--log=verbose"))

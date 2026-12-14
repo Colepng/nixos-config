@@ -51,3 +51,5 @@
 ;; (unpin! pinned-package another-pinned-package)
 ;; ...Or *all* packages (NOT RECOMMENDED; will likely break things)
 ;; (unpin! t)
+(package! idris-mode :recipe (:host github :repo "idris-hackers/idris-mode"))
+(package! github-dark-vscode-theme)

@@ -54,6 +54,7 @@
     idris2
     idris2Packages.idris2Lsp
     idris2Packages.pack
+    kicad
     python3Packages.python-lsp-server
   ];
 }

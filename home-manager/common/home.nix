@@ -45,7 +45,6 @@
     taskwarrior-tui
     taskwarrior3
     jellyfin-mpv-shim
-    jetbrains.idea
     eddie
     telegram-desktop
     vscode

@@ -6,6 +6,10 @@
   programs = {
     fish.enable = true;
 
+    # fuse = {
+    #   userAllowOther = true;
+    # };
+
     starship = {
       enable = true;
       enableFishIntegration = true;

@@ -56,5 +56,6 @@
     idris2Packages.pack
     kicad
     python3Packages.python-lsp-server
+    vial
   ];
 }

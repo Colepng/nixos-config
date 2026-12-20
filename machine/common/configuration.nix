@@ -70,6 +70,7 @@
     [
       gparted
       git
+      vial
     ]
     ++ [
       agenix.packages.${stdenv.hostPlatform.system}.default
@@ -79,6 +80,9 @@
     "root"
     "cole"
   ];
+
+  hardware.keyboard.qmk.enable = true;
+  services.udev.packages = with pkgs; [ vial ];
 
   security.polkit = {
     enable = true;

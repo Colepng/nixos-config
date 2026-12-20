@@ -48,7 +48,7 @@
     eddie
     telegram-desktop
     vscode
-    clang-tools
+    llvmPackages_23.clang-tools
     metals
     scalafmt
     idris2

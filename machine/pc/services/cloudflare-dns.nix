@@ -4,7 +4,7 @@
     enable = true;
     apiTokenFile = config.age.secrets.cloudflare.path;
     domains = [
-      "airtail.colepng.com"
+      # "airtail.colepng.com"
       "beszel.colepng.com"
       "books.colepng.com"
       "*.colepng.com"

@@ -47,9 +47,9 @@
       reverse_proxy localhost:3000
     '';
 
-    virtualHosts."airtail.colepng.com".extraConfig = ''
-      reverse_proxy localhost:3001
-    '';
+    # virtualHosts."airtail.colepng.com".extraConfig = ''
+    #   reverse_proxy localhost:3001
+    # '';
 
     virtualHosts."taskchampion.colepng.com".extraConfig = ''
       reverse_proxy localhost:8081

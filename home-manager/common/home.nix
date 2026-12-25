@@ -33,7 +33,7 @@
     racket
     vlc
     evince
-    nvtopPackages.intel
+    nvtop
     linuxKernel.packages.linux_zen.cpupower
     hunspell
     hunspellDicts.en_CA

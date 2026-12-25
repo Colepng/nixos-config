@@ -57,5 +57,6 @@
     kicad
     python3Packages.python-lsp-server
     vial
+    rustup
   ];
 }

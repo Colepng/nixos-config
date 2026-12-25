@@ -59,9 +59,9 @@
       reverse_proxy localhost:5055
     '';
 
-    virtualHosts."hedgedoc.colepng.com".extraConfig = ''
-      reverse_proxy localhost:3002
-    '';
+    # virtualHosts."hedgedoc.colepng.com".extraConfig = ''
+    #   reverse_proxy localhost:3002
+    # '';
 
     virtualHosts."beszel.colepng.com".extraConfig = ''
       reverse_proxy localhost:8090

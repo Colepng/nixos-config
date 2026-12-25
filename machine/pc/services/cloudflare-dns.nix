@@ -15,7 +15,7 @@
       "eli.colepng.com"
       "files.colepng.com"
       "grafana.colepng.com"
-      "hedgedoc.colepng.com"
+      # "hedgedoc.colepng.com"
       "home.colepng.com"
       "immich.colepng.com"
       "iqbit.colepng.com"

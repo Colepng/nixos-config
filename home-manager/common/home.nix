@@ -5,7 +5,7 @@
   home.username = "cole";
   home.homeDirectory = "/home/cole";
 
-  home.stateVersion = "26.05";
+  home.stateVersion = "27.05";
 
   home.sessionVariables = {
     EDITOR = "emacs";

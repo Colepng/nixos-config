@@ -115,11 +115,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797949210,
-        "narHash": "sha256-DvSqwOUOy1eG/O6lVzjkdqtR3w+UoJ0f8T76pWZU7rA=",
+        "lastModified": 1798211543,
+        "narHash": "sha256-vAnLhe2JyK8+1zFPNGFWEBoDgSO5m1eNREnD2XMj1nk=",
         "owner": "AvengeMedia",
         "repo": "dgop",
-        "rev": "ef39910d7119a35db6654ab843099cf1aabd89c6",
+        "rev": "6fb1d5a4ba25fb018a94bd154949d0bcc0c2b9a5",
         "type": "github"
       },
       "original": {

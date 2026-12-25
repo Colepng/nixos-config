@@ -11,6 +11,7 @@
     ./jellyfin.nix
     ./taskchampion.nix
     ./torrenting.nix
+    ./uptime-kuma.nix
   ];
 
   services.fail2ban.enable = true;

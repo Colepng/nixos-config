@@ -23,6 +23,7 @@
       "mc.colepng.com"
       "minecraft.colepng.com"
       "nextcloud-aio.colepng.com"
+      "uptime.colepng.com"
       "obsidian.colepng.com"
       "photos.colepng.com"
       "print.colepng.com"

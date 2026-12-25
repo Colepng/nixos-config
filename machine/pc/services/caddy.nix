@@ -66,5 +66,9 @@
     virtualHosts."beszel.colepng.com".extraConfig = ''
       reverse_proxy localhost:8090
     '';
+
+    virtualHosts."uptime.colepng.com".extraConfig = ''
+      reverse_proxy localhost:3001
+    '';
   };
 }

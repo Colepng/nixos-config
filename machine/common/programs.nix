@@ -43,7 +43,7 @@
     nix-ld.enable = true;
 
     coolercontrol = {
-      enable = true;
+      enable = false;
     };
   };
 }
